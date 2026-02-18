@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- ===== META TAGS ===== -->
+    <title>Our Products - Paradise Pharma | Pharmaceutical Products Pakistan</title>
+    <meta name="description" content="Browse Paradise Pharma's complete range of pharmaceutical products: syrups, sachets, external preparations, re-packed medicines, and upcoming antibiotics including Ceftriaxone, Cefixime, and Cefoperazone.">
+    <meta name="keywords" content="pharmaceutical products Pakistan, Ceftriaxone 1gm IV, Ceftriaxone 500mg IV, Cefixime 100mg suspension, Cefixime 200mg suspension, Cefixime 400mg capsules, Cefoperazone sulbactam 1gm, Cefoperazone sulbactam 2gm, antibiotic manufacturers Pakistan, injectable antibiotics, cephalosporin antibiotics, DRAP registered medicines">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Our Products - Paradise Pharma">
+    <meta property="og:description" content="Quality pharmaceutical products including syrups, sachets, external preparations, and upcoming antibiotic injections.">
+    
+    <link rel="canonical" href="https://www.paradisepharmaceutical.com/products.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Upcoming badge styling */
+        .upcoming-badge {
+            background: linear-gradient(135deg, #f4a261, #e9c46a);
+            color: var(--primary-dark);
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 50px;
+            margin-left: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        
+        .upcoming-section {
+            background: linear-gradient(135deg, #fff9f0, #fff);
+            border-radius: 50px;
+            padding: 60px 40px;
+            margin-top: 40px;
+            border: 2px dashed var(--secondary);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .upcoming-section::before {
+            content: "Coming Soon";
+            position: absolute;
+            top: 20px;
+            right: -30px;
+            background: var(--gradient-accent);
+            color: white;
+            padding: 8px 40px;
+            transform: rotate(45deg);
+            font-size: 0.9rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            box-shadow: 0 5px 15px rgba(244,162,97,0.3);
+        }
+        
+        .product-item.upcoming {
+            border: 2px solid var(--secondary);
+            background: linear-gradient(135deg, #fff, #fff9f0);
+            position: relative;
+        }
+        
+        .product-item.upcoming::after {
+            content: "NEW";
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--gradient-accent);
+            color: var(--primary-dark);
+            padding: 4px 12px;
+            border-radius: 50px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #0a5c4a, #1a7b65); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-right: 12px;">
+                    <i class="fas fa-pills" style="color: white; font-size: 24px;"></i>
+                </div>
+                <span class="logo-text">Paradise <span>Pharma</span></span>
+            </a>
+            
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="products.html" class="active">Our Products</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Products</h1>
+            <p>High-quality pharmaceutical products across four specialized sections<span class="upcoming-badge">Coming Soon: Antibiotics</span></p>
+        </div>
+    </section>
+
+    <!-- Product Navigation Pills -->
+    <section class="product-nav">
+        <div class="container">
+            <div class="product-pills">
+                <a href="#syrup" class="product-pill active">Syrup Section</a>
+                <a href="#sachet" class="product-pill">Sachet Section</a>
+                <a href="#external" class="product-pill">External Preparation</a>
+                <a href="#repacking" class="product-pill">Re-Packing Section</a>
+                <a href="#upcoming" class="product-pill" style="background: var(--gradient-accent); color: var(--primary-dark);">🚀 Upcoming Antibiotics</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Syrup Section -->
+    <section id="syrup" class="category-section">
+        <div class="container">
+            <div class="category-head">
+                <div class="category-icon"><i class="fas fa-flask"></i></div>
+                <h2>Syrup Section</h2>
+                <span class="category-badge">7 Products</span>
+            </div>
+            <div class="products-grid">
+                <!-- Addol -->
+                <div class="product-item">
+                    <div class="product-header">
+                        <h3>Addol Oral Suspension</h3>
+                        <span class="product-reg">DRAP Reg. 071545</span>
+                    </div>
+                    <p class="product-desc">Paracetamol 120mg suspension for fever and pain relief. Trusted pediatric formula.</p>
+                    <div class="product-packs">
+                        <span class="pack">60ml <span>Rs.62.90</span></span>
+                        <span class="pack">450ml <span>Rs.441.40</span></span>
+                    </div>
+                </div>
+
+                <!-- Ibuprofen -->
+                <div class="product-item">
+                    <div class="product-header">
+                        <h3>Ibuprofen Oral Suspension</h3>
+                        <span class="product-reg">DRAP Reg. 071547</span>
+                    </div>
+                    <p class="product-desc">Ibuprofen 100mg suspension for pain, inflammation, and fever management.</p>
+                    <div class="product-packs">
+                        <span class="pack">60ml <span>Rs.60.60</span></span>
+                        <span class="pack">90ml <span>Rs.93.80</span></span>
+                        <span class="pack">450ml <span>Rs.457.90</span></span>
+                    </div>
+                </div>
+
+                <!-- Parasmith -->
+                <div class="product-item">
+                    <div class="product-header">
+                        <h3>Parasmith</h3>
+                        <span class="product-reg">DRAP Reg. 076912</span>
+                    </div>
+                    <p class="product-desc">Simethicone for gas relief, colic, and digestive comfort. Fast-acting formula.</p>
+                    <div class="product-packs">
+                        <span class="pack">120ml <span>Rs.190.00</span></span>
+                        <span class="pack">450ml <span>Rs.615.00</span></span>
+                    </div>
+                </div>
+
+                <!-- Pytacon -->
+                <div class="product-item">
+                    <div class="product-header">
+                        <h3>Pytacon Oral Solution</h3>
+                        <span class="product-reg">DRAP Reg. 076913</span>
+                    </div>
+                    <p class="product-desc">Vitamin B12 syrup for energy boost, nerve health, and overall vitality.</p>
+                    <div class="product-packs">
+                        <span class="pack">120ml <span>Rs.250.00</span></span>
+                    </div>
+                </div>
+
+                <!-- Parapipe -->
+                <div class="product-item">
+                    <div class="product-header">
+                        <h3>Parapipe Elixir</h3>
+                        <span class="product-reg">DRAP Reg. 071549</span>
+                    </div>
+                    <p class="product-desc">Piperazine Citrate syrup for effective worm infection treatment.</p>
+                    <div class="product-packs">
+                        <span class="pack">30ml <span>Rs.70.00</span></span>
+                    </div>
+                </div>
+
+                <!-- Parasolve -->
+                <div class="product-item">
+                    <div class="product-header">
+                        <h3>Parasolve Oral Solution</h3>
+                        <span class="product-reg">DRAP Reg. 076914</span>
+                    </div>
+                    <p class="product-desc">Liquid ORS for rapid rehydration and electrolyte balance.</p>
+                    <div class="product-packs">
+                        <span class="pack">500ml <span>Rs.190.00</span></span>
+                    </div>
+                </div>
+
+                <!-- Pyrolex Drops -->
+                <div class="product-item">
+                    <div class="product-header">
+                        <h3>Pyrolex Drops</h3>
+                        <span class="product-reg">DRAP Reg. 078647</span>
+                    </div>
+                    <p class="product-desc">Sodium Pico Sulphate drops for gentle constipation relief.</p>
+                    <div class="product-packs">
+                        <span class="pack">15ml <span>Rs.165.00</span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sachet Section -->
+    <section id="sachet" class="category-section">
+        <div class="container">
+            <div class="category-head">
+                <div class="category-icon"><i class="fas fa-square"></i></div>
+                <h2>Sachet Section</h2>
+                <span class="category-badge">1 Product</span>
+            </div>
+            <div class="single-product">
+                <div class="single-icon"><i class="fas fa-square"></i></div>
+                <div class="single-content">
+                    <h3>ORS Sachet</h3>
+                    <span class="product-reg">DRAP Reg. 078648</span>
+                    <p>Oral Rehydration Salt for dehydration treatment. WHO recommended formula.</p>
+                    <div class="product-packs">
+                        <span class="pack">Single Sachet <span>Rs.30.00</span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- External Section -->
+    <section id="external" class="category-section">
+        <div class="container">
+            <div class="category-head">
+                <div class="category-icon"><i class="fas fa-spray-can"></i></div>
+                <h2>External Preparation</h2>
+                <span class="category-badge">10 Products</span>
+            </div>
+            <div class="products-grid">
+                <!-- Povidone-Iodine 10% -->
+                <div class="product-item">
+                    <div class="product-header">
+                        <h3>Povidone-Iodine 10%</h3>
+                        <span class="product-reg">DRAP Reg. 077116</span>
+                    </div>
+                    <p class="product-desc">Antiseptic solution for wound disinfection and surgical preparation.</p>
+                    <div class="product-packs">
+                        <span class="pack">60ml <span>Rs.150.00</span></span>
+                        <span class="pack">450ml <span>Rs.792.30</span></span>
+                    </div>
+                </div>
+
+                <!-- Povidone-Iodine 7.5% -->
+                <div class="product-item">
+                    <div class="product-header">
+                        <h3>Povidone-Iodine 7.5%</h3>
+                        <span class="product-reg">DRAP Reg. 071551</span>
+                    </div>
+                    <p class="product-desc">Antiseptic solution for surgical scrub and hand hygiene.</p>
+                    <div class="product-packs">
+                        <span class="pack">50ml <span>Rs.145.00</span></span>
+                        <span class="pack">60ml <span>Rs.156.70</span></span>
+                        <span class="pack">450ml <span>Rs.816.60</span></span>
+                    </div>
+                </div>
+
+                <!-- Ichthamol Glycerin -->
+                <div class="product-item">
+                    <div class="product-header">
+                        <h3>Ichthamol Glycerin</h3>
+                        <span class="product-reg">DRAP Reg. 071550</span>
+                    </div>
+                    <p class="product-desc">For skin conditions, boils, and localized inflammation.</p>
+                    <div class="product-packs">
+                        <span class="pack">30gm <span>Rs.120.00</span></span>
+                        <span class="pack">200gm <span>Rs.510.00</span></span>
+                    </div>
+                </div>
+
+                <!-- Hydrogen Peroxide -->
+                <div class="product-item">
+                    <div class="product-header">
+                        <h3>Hydrogen Peroxide</h3>
+                        <span class="product-reg">DRAP Reg. 074320</span>
+                    </div>
+                    <p class="product-desc">Antiseptic and cleansing agent for wounds and oral hygiene.</p>
+                    <div class="product-packs">
+                        <span class="pack">60ml <span>Rs.48.00</span></span>
+                        <span class="pack">400ml <span>Rs.255.00</span></span>
+                    </div>
+                </div>
+
+                <!-- Lugol's Iodine -->
+                <div class="product-item">
+                    <div class="product-header">
+                        <h3>Lugol's Iodine</h3>
+                        <span class="product-reg">DRAP Reg. 078961</span>
+                    </div>
+                    <p class="product-desc">Iodine solution for various medical and laboratory applications.</p>
+                    <div class="product-packs">
+                        <span class="pack">25ml <span>Rs.520.00</span></span>
+                    </div>
+                </div>
+
+                <!-- Tincture Iodine -->
+                <div class="product-item">
+                    <div class="product-header">
+                        <h3>Tincture Iodine</h3>
+                        <span class="product-reg">DRAP Reg. 074319</span>
+                    </div>
+                    <p class="product-desc">Antiseptic solution for minor cuts and wounds.</p>
+                    <div class="product-packs">
+                        <span class="pack">60ml <span>Rs.45.00</span></span>
+                        <span class="pack">450ml <span>Rs.295.00</span></span>
+                    </div>
+                </div>
+
+                <!-- Soda Glycerin Ear Drops -->
+                <div class="product-item">
+                    <div class="product-header">
+                        <h3>Soda Glycerin Ear Drops</h3>
+                        <span class="product-reg">DRAP Reg. 077091</span>
+                    </div>
+                    <p class="product-desc">For ear wax softening and removal.</p>
+                    <div class="product-packs">
+                        <span class="pack">10ml <span>Rs.65.00</span></span>
+                    </div>
+                </div>
+
+                <!-- Gentian Violet -->
+                <div class="product-item">
+                    <div class="product-header">
+                        <h3>Gentian Violet</h3>
+                        <span class="product-reg">DRAP Reg. 078960</span>
+                    </div>
+                    <p class="product-desc">Antifungal and antiseptic solution for skin infections.</p>
+                    <div class="product-packs">
+                        <span class="pack">25ml <span>Rs.45.00</span></span>
+                    </div>
+                </div>
+
+                <!-- Mercurochrome -->
+                <div class="product-item">
+                    <div class="product-header">
+                        <h3>Mercurochrome Lotion</h3>
+                        <span class="product-reg">DRAP Reg. 078646</span>
+                    </div>
+                    <p class="product-desc">Antiseptic for minor wounds and cuts.</p>
+                    <div class="product-packs">
+                        <span class="pack">25ml <span>Rs.140.00</span></span>
+                    </div>
+                </div>
+
+                <!-- Glycerine Suppositories -->
+                <div class="product-item">
+                    <div class="product-header">
+                        <h3>Glycerine Suppositories</h3>
+                        <span class="product-reg">DRAP Reg. 074321</span>
+                    </div>
+                    <p class="product-desc">For gentle constipation relief. Available in adult and infant sizes.</p>
+                    <div class="product-packs">
+                        <span class="pack">Adult <span>Rs.85.00</span></span>
+                        <span class="pack">Infant <span>Rs.80.00</span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Re-packing Section -->
+    <section id="repacking" class="category-section">
+        <div class="container">
+            <div class="category-head">
+                <div class="category-icon"><i class="fas fa-box-open"></i></div>
+                <h2>Re-Packing Section</h2>
+                <span class="category-badge">3 Products</span>
+            </div>
+            <div class="products-grid">
+                <!-- Pure Glycerine -->
+                <div class="product-item">
+                    <div class="product-header">
+                        <h3>Pure Glycerine</h3>
+                        <span class="product-reg">Reg. 000742</span>
+                    </div>
+                    <p class="product-desc">For medicinal and cosmetic use. High purity grade.</p>
+                    <div class="product-packs">
+                        <span class="pack">25gm <span>Rs.90.00</span></span>
+                        <span class="pack">50gm <span>Rs.150.00</span></span>
+                        <span class="pack">100gm <span>Rs.185.00</span></span>
+                    </div>
+                </div>
+
+                <!-- Liquid Paraffin -->
+                <div class="product-item">
+                    <div class="product-header">
+                        <h3>Liquid Paraffin</h3>
+                        <span class="product-reg">Reg. 000742</span>
+                    </div>
+                    <p class="product-desc">For constipation relief and cosmetic applications.</p>
+                    <div class="product-packs">
+                        <span class="pack">25ml <span>Rs.90.00</span></span>
+                        <span class="pack">400ml <span>Rs.700.00</span></span>
+                    </div>
+                </div>
+
+                <!-- Castor Oil -->
+                <div class="product-item">
+                    <div class="product-header">
+                        <h3>Castor Oil</h3>
+                        <span class="product-reg">Reg. 000742</span>
+                    </div>
+                    <p class="product-desc">For medicinal and cosmetic use. Cold-pressed quality.</p>
+                    <div class="product-packs">
+                        <span class="pack">25gm <span>Rs.90.00</span></span>
+                        <span class="pack">50gm <span>Rs.150.00</span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== UPCOMING PRODUCTS SECTION ===== -->
+    <section id="upcoming" class="category-section">
+        <div class="container">
+            <div class="upcoming-section">
+                <div class="category-head" style="margin-bottom: 40px;">
+                    <div class="category-icon" style="background: var(--gradient-accent);"><i class="fas fa-rocket" style="color: var(--primary-dark);"></i></div>
+                    <h2 style="color: var(--primary-dark);">🚀 Upcoming Antibiotics</h2>
+                    <span class="category-badge" style="background: var(--gradient-accent); color: var(--primary-dark);">Coming Soon</span>
+                </div>
+                
+                <p style="text-align: center; color: var(--gray); margin-bottom: 40px; font-size: 1.1rem;">
+                    We are excited to announce our upcoming range of high-quality antibiotic injections and suspensions. 
+                    These products are under development and will be available soon after DRAP approval.
+                </p>
+                
+                <div class="products-grid">
+                    <!-- Ceftriaxone Sodium IV 1g -->
+                    <div class="product-item upcoming">
+                        <div class="product-header">
+                            <h3>Ceftriaxone Sodium IV 1g <span style="font-size: 0.8rem; color: var(--gray);">(Coming Soon)</span></h3>
+                            <span class="product-reg" style="background: var(--gradient-accent); color: var(--primary-dark);">Upcoming</span>
+                        </div>
+                        <p class="product-desc">Third-generation cephalosporin antibiotic for serious bacterial infections. For intravenous administration.</p>
+                        <div class="product-packs">
+                            <span class="pack">1g Injection <span>Price TBD</span></span>
+                        </div>
+                        <div style="margin-top: 15px; font-size: 0.85rem; color: var(--secondary);">
+                            <i class="fas fa-clock"></i> Expected Launch: Q2 2026
+                        </div>
+                    </div>
+
+                    <!-- Ceftriaxone Sodium IV 500mg -->
+                    <div class="product-item upcoming">
+                        <div class="product-header">
+                            <h3>Ceftriaxone Sodium IV 500mg <span style="font-size: 0.8rem; color: var(--gray);">(Coming Soon)</span></h3>
+                            <span class="product-reg" style="background: var(--gradient-accent); color: var(--primary-dark);">Upcoming</span>
+                        </div>
+                        <p class="product-desc">Third-generation cephalosporin antibiotic for moderate bacterial infections. IV administration.</p>
+                        <div class="product-packs">
+                            <span class="pack">500mg Injection <span>Price TBD</span></span>
+                        </div>
+                        <div style="margin-top: 15px; font-size: 0.85rem; color: var(--secondary);">
+                            <i class="fas fa-clock"></i> Expected Launch: Q2 2026
+                        </div>
+                    </div>
+
+                    <!-- Cefixime 100mg Suspension -->
+                    <div class="product-item upcoming">
+                        <div class="product-header">
+                            <h3>Cefixime 100mg Suspension <span style="font-size: 0.8rem; color: var(--gray);">(Coming Soon)</span></h3>
+                            <span class="product-reg" style="background: var(--gradient-accent); color: var(--primary-dark);">Upcoming</span>
+                        </div>
+                        <p class="product-desc">Oral cephalosporin antibiotic for pediatric use. Effective against respiratory and UT infections.</p>
+                        <div class="product-packs">
+                            <span class="pack">60ml <span>Price TBD</span></span>
+                        </div>
+                        <div style="margin-top: 15px; font-size: 0.85rem; color: var(--secondary);">
+                            <i class="fas fa-clock"></i> Expected Launch: Q3 2026
+                        </div>
+                    </div>
+
+                    <!-- Cefixime 200mg Suspension -->
+                    <div class="product-item upcoming">
+                        <div class="product-header">
+                            <h3>Cefixime 200mg Suspension <span style="font-size: 0.8rem; color: var(--gray);">(Coming Soon)</span></h3>
+                            <span class="product-reg" style="background: var(--gradient-accent); color: var(--primary-dark);">Upcoming</span>
+                        </div>
+                        <p class="product-desc">Oral cephalosporin antibiotic for children and adults. Higher strength for enhanced efficacy.</p>
+                        <div class="product-packs">
+                            <span class="pack">60ml <span>Price TBD</span></span>
+                        </div>
+                        <div style="margin-top: 15px; font-size: 0.85rem; color: var(--secondary);">
+                            <i class="fas fa-clock"></i> Expected Launch: Q3 2026
+                        </div>
+                    </div>
+
+                    <!-- Cefixime 400mg Capsules -->
+                    <div class="product-item upcoming">
+                        <div class="product-header">
+                            <h3>Cefixime 400mg Capsules <span style="font-size: 0.8rem; color: var(--gray);">(Coming Soon)</span></h3>
+                            <span class="product-reg" style="background: var(--gradient-accent); color: var(--primary-dark);">Upcoming</span>
+                        </div>
+                        <p class="product-desc">Oral cephalosporin antibiotic in capsule form. Convenient dosing for adult patients.</p>
+                        <div class="product-packs">
+                            <span class="pack">10's Capsules <span>Price TBD</span></span>
+                            <span class="pack">20's Capsules <span>Price TBD</span></span>
+                        </div>
+                        <div style="margin-top: 15px; font-size: 0.85rem; color: var(--secondary);">
+                            <i class="fas fa-clock"></i> Expected Launch: Q3 2026
+                        </div>
+                    </div>
+
+                    <!-- Cefoperazone Sulbactam 1gm -->
+                    <div class="product-item upcoming">
+                        <div class="product-header">
+                            <h3>Cefoperazone + Sulbactam 1g <span style="font-size: 0.8rem; color: var(--gray);">(Coming Soon)</span></h3>
+                            <span class="product-reg" style="background: var(--gradient-accent); color: var(--primary-dark);">Upcoming</span>
+                        </div>
+                        <p class="product-desc">Combination antibiotic for resistant bacterial infections. Broad-spectrum coverage.</p>
+                        <div class="product-packs">
+                            <span class="pack">1g Injection <span>Price TBD</span></span>
+                        </div>
+                        <div style="margin-top: 15px; font-size: 0.85rem; color: var(--secondary);">
+                            <i class="fas fa-clock"></i> Expected Launch: Q4 2026
+                        </div>
+                    </div>
+
+                    <!-- Cefoperazone Sulbactam 2gm -->
+                    <div class="product-item upcoming">
+                        <div class="product-header">
+                            <h3>Cefoperazone + Sulbactam 2g <span style="font-size: 0.8rem; color: var(--gray);">(Coming Soon)</span></h3>
+                            <span class="product-reg" style="background: var(--gradient-accent); color: var(--primary-dark);">Upcoming</span>
+                        </div>
+                        <p class="product-desc">Higher strength combination antibiotic for severe infections. Enhanced bactericidal activity.</p>
+                        <div class="product-packs">
+                            <span class="pack">2g Injection <span>Price TBD</span></span>
+                        </div>
+                        <div style="margin-top: 15px; font-size: 0.85rem; color: var(--secondary);">
+                            <i class="fas fa-clock"></i> Expected Launch: Q4 2026
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional Info for Upcoming Products -->
+                <div style="margin-top: 50px; padding: 30px; background: rgba(244,162,97,0.1); border-radius: 30px; text-align: center;">
+                    <i class="fas fa-flask" style="font-size: 3rem; color: var(--secondary); margin-bottom: 15px;"></i>
+                    <h3 style="color: var(--primary-dark); margin-bottom: 15px;">Expanding Our Antibiotic Range</h3>
+                    <p style="color: var(--gray); max-width: 600px; margin: 0 auto; line-height: 1.8;">
+                        Paradise Pharma is investing in state-of-the-art manufacturing facilities for sterile injectables 
+                        and oral antibiotics. These upcoming products will meet international quality standards and 
+                        DRAP regulations. For pre-launch inquiries or partnership opportunities, please contact our team.
+                    </p>
+                    <a href="contact.html" class="btn btn-primary" style="margin-top: 25px;">Inquire About Upcoming Products</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-logo">
+                    <h3>Paradise <span>Pharma</span></h3>
+                    <p class="footer-about">Quality medicines, integrity, and care since 2012. Expanding our range to include high-quality antibiotics.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#syrup">Syrups</a></li>
+                        <li><a href="#sachet">Sachets</a></li>
+                        <li><a href="#external">External</a></li>
+                        <li><a href="#repacking">Re-packing</a></li>
+                        <li><a href="#upcoming" style="color: var(--secondary);">🚀 Upcoming Antibiotics</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 23 KM Sheikhupura Road, Lahore</p>
+                    <p><i class="fas fa-phone"></i> +92 321 9451968</p>
+                    <p><i class="fas fa-envelope"></i> info@paradisepharmaceutical.com</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Paradise Pharma. All rights reserved. | New antibiotic range coming soon.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Certificate Modal -->
+    <div id="certModal" class="cert-modal" onclick="closeCertificateModal()">
+        <span class="cert-modal-close" onclick="closeCertificateModal()">&times;</span>
+        <div class="cert-modal-content">
+            <img id="modalImage" src="" alt="Certificate">
+        </div>
+        <div id="modalCaption" class="cert-modal-caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
